@@ -1,3 +1,5 @@
+Modules are craftable modification chips that you can apply, via a Module Manipulator portal frame block, that augment the portal in different ways based on the chip. Not all are craftable, however, and whispers speak of long-lost modules in chests hidden throughout the lands.
+
 ### Blank Module
 ![Blank Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/blank_module.png)
 
