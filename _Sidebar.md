@@ -2,7 +2,7 @@
 
 > * [about](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
 
-> ## [PORTALS](https://github.com/SkyNetAB/enhanced-portals/wiki/)
+> ## PORTALS
 
 > * [getting started](https://github.com/SkyNetAB/enhanced-portals/wiki/Getting-Started)
 
