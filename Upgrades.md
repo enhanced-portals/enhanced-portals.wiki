@@ -4,8 +4,8 @@
 * [Network Interface Upgrade](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades#network-interface-upgrade)
 * [Redstone Interface Upgrade](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades#redstone-interface-upgrade)
 * [Dialing Device Upgrade](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades#dialing-device-upgrade)
-* [Energy TransportationModule Upgrade](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades#energy-transportation-upgrade)
-* [Item TransportationModule Upgrade](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades#item-transportation-upgrade)
+* [Energy Transportation Module Upgrade](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades#energy-transportation-upgrade)
+* [Item Transportation Module Upgrade](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades#item-transportation-upgrade)
 * [Fluid Transportation Module Upgrade](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades#fluid-transportation-upgrade)
 
 Upgrades are convenient items that allow you to change regular Portal Frames into one of the advanced frame blocks without having to reconfigure the portal structure.
