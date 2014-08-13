@@ -1,3 +1,13 @@
+##Contents
+* [Blank Module](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules#blank-module)
+* [Particle Destroyer Module](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules#particle-destroyer-module)
+* [Rainbow Module](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules#rainbow-particle-module)
+* [Silencer Module](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules#silencer-module)
+* [Momentum Module](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules#momentum-module)
+* [Particle Shader Module](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules#particle-shader-module)
+* [Facing Module](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules#facing-module)
+* [FeatherFall Module](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules#featherfall-module)
+
 Modules are craftable modification chips that you can apply, via a Module Manipulator portal frame block, that augment the portal in different ways based on the chip. Not all are craftable, however, and whispers speak of long-lost modules in chests hidden throughout the lands.
 
 ### Blank Module
