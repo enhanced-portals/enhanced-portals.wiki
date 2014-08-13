@@ -13,7 +13,7 @@ The base chip used to craft the other modules.
 ***
 
 ### Rainbow Particle Module
-![Rainbow Particle Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/rainbow_particle_module.png)
+![Rainbow Particle Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/rainbow_module.png)
 
 The base chip used to craft the other modules.
 
