@@ -1,6 +1,6 @@
 > ## [HOME](https://github.com/SkyNetAB/enhanced-portals/wiki/)
 
-> * ### [ABOUT](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * ### [about](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
 
 > ## [PORTALS](https://github.com/SkyNetAB/enhanced-portals/wiki/)
 
