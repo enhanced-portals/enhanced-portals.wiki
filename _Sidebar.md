@@ -4,10 +4,10 @@
 
 > ## CRAFTING
 
-> * ### [BLOCKS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks)
+> * ### [blocks](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks)
 
-> * ### [ITEMS](https://github.com/SkyNetAB/enhanced-portals/wiki/Items)
+> * ### [items](https://github.com/SkyNetAB/enhanced-portals/wiki/Items)
 
-> * ### [MODULES](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules)
+> * ### [modules](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules)
 
-> * ### [UPGRADES](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades)
+> * ### [upgrades](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades)
