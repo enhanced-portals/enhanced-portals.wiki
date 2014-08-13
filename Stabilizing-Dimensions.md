@@ -1,0 +1,5 @@
+The Dimensional Bridge Stabilizer allows several simultaneous wormholes to be created depending on it's volume.
+
+To create a DBS, place 12 Dimensional Bridge Stabilizer blocks in a configuration of 2 high, 3 wide, 2 long (2x3x2), or 2 high, 3 wide, 3 long, and right click on any block with a Wrench. If configured correctly, a functional DBS will form.
+
+Each tier of a DBS will allow you to maintain 2 more portals and you may create up to 256 tiers from a single DBS. You cannot add on extra tiers once a DBS is formed, so plan accordingly or you may have to relink any pre-existing portals if you break the DBS. A DBS can hold a charge of about 15,000 RF per tier, and will expend it's storage as portals are being used. If you chose to minimize the power level that the DBS feeds the wormholes, the result will be unstable connections. Instability within a wormhole brings with it unclear side effects, and molecular rearrangement has not been unheard of.
