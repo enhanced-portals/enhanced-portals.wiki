@@ -1,7 +1,7 @@
-> **[HOME](https://github.com/SkyNetAB/enhanced-portals/wiki/)**
+> **## [HOME](https://github.com/SkyNetAB/enhanced-portals/wiki/)**
 
-> **[ABOUT](https://github.com/SkyNetAB/enhanced-portals/wiki/About)**
+> **##[ABOUT](https://github.com/SkyNetAB/enhanced-portals/wiki/About)**
 
-> **[BLOCKS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks)**
+> **##[BLOCKS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks)**
 
-> **[ITEMS](https://github.com/SkyNetAB/enhanced-portals/wiki/Items)**
+> **##[ITEMS](https://github.com/SkyNetAB/enhanced-portals/wiki/Items)**
