@@ -2,6 +2,8 @@
 
 > ## [ABOUT](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
 
-> ## [BLOCKS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks)
+> ## CRAFTING
 
-> ## [ITEMS](https://github.com/SkyNetAB/enhanced-portals/wiki/Items)
+>> ## [BLOCKS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks)
+
+>> ## [ITEMS](https://github.com/SkyNetAB/enhanced-portals/wiki/Items)
