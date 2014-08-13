@@ -4,17 +4,17 @@
 
 > ## [PORTALS](https://github.com/SkyNetAB/enhanced-portals/wiki/)
 
-> * [getting started](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [getting started](https://github.com/SkyNetAB/enhanced-portals/wiki/Getting-Started)
 
-> * [stabilizing dimensions](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [stabilizing dimensions](https://github.com/SkyNetAB/enhanced-portals/wiki/Stabilizing-Dimensions)
 
-> * [building the harness](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [building the harness](https://github.com/SkyNetAB/enhanced-portals/wiki/Building-The-Harness)
 
-> * [igniting a black hole](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [igniting a black hole](https://github.com/SkyNetAB/enhanced-portals/wiki/Igniting-A-Black-Hole)
 
-> * [phoning home](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [phoning home](https://github.com/SkyNetAB/enhanced-portals/wiki/Phoning-Home)
 
-> * [accessorizing](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [accessorizing](https://github.com/SkyNetAB/enhanced-portals/wiki/Accessorizing)
 
 > ## CRAFTING
 
