@@ -18,10 +18,10 @@
 
 > ## CRAFTING
 
-> * ### [blocks](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks)
+> * [blocks](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks)
 
-> * ### [items](https://github.com/SkyNetAB/enhanced-portals/wiki/Items)
+> * [items](https://github.com/SkyNetAB/enhanced-portals/wiki/Items)
 
-> * ### [modules](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules)
+> * [modules](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules)
 
-> * ### [upgrades](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades)
+> * [upgrades](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades)
