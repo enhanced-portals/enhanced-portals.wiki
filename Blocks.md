@@ -1,11 +1,13 @@
 ### Portal Frame
 ![Portal Frame Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/portal_frame.png)
+
 The Portal Frame made out of a reinforced metal that, when exposed to high gravity, strengthen it, making it ideal in the strenuous task of harnessing a wormhole portal. It is used in the construction of a Portal, and in the crafting of other portal blocks.
 
 ***
 
 ### Portal Controller
 ![Portal Controller Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/portal_controller.png)
+
 The Portal Controller is the computational hub for the entire Portal structure. It acts as a hub and communicates with the DBS to stabilize and transfer data to and from the wormhole. You can remove, replace, or add more portal blocks onto the portal structure, but as long as the Portal Controller doesn't get broken, you wont need to re-establish a link to the DBS.
 
 To link the Controller to a DBS, you will need to right click on it with a Location Card that has already been synced to a DBS. Once it has been successfully linked, you may set the portals Unique ID (UID), which allows you to access the portal, if configured with a Dialing Device.
@@ -16,6 +18,7 @@ If you set the Controller to Private, only portals on the same DBS can access it
 
 ### Redstone Interface
 ![Redstone Interface Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/redstone_interface.png)
+
 The Redstone Interface portal block allows you to interact with portal subroutines through the use of simple redstone signals. Simply craft and attach the block in any configuration to the frame and right-click on it with a wrench to access the Redstone Interface GUI.
 
 Keep in mind that you can add as many Redstone Interface blocks as you'd like to increase your options in what you can accomplish.
@@ -46,6 +49,7 @@ You can set your Redstone Interface to one of two modes: Input and Output. Input
 
 ### Network Interface
 ![Network Interface Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/network_interface.png)
+
 The Network Interface augments the Portal Controller to establish a network connection to other portals. When crafted and placed onto a portal frame, you can right click on it with a wrench to access the Network GUI.
 
 By setting a network identifier in it's GUI, it will connect to all the portals linked up to the same network identifier. By using a Redstone Interface and setting it to create a portal, it will create a portal to the next portal in the network list (defined by the order in which you add them).
@@ -54,6 +58,7 @@ By setting a network identifier in it's GUI, it will connect to all the portals 
 
 ### Dialing Device
 ![Dialing Device Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/dialing_device.png)
+
 The Dialling Device is an upgraded version of the Network Interface. Instead of connecting to networks, it is able to connect to other portals directly by dialling their unique Portal ID. You can also save portal IDs into a list from which you can easily select and dial to in the future.
 
 In addition, it also has the ability to customize the portal, frame and particle texture based on which portal it is dialling. It will also turn the receiving portal's textures into the same texture. When the connection is terminated, both portals will return to their original textures.
@@ -62,30 +67,35 @@ In addition, it also has the ability to customize the portal, frame and particle
 
 ### Module Manipulator
 ![Module Manipulator Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/module_manipulator.png)
+
 Module Manipulators allow custom modifications, called Modules, to augment the portal it's placed in. Simply craft the Module Manipulator block and place it onto a portal frame. You can access the GUI via right-clicking on it with a wrench.
 
 ***
 
 ### Fluid Transportation Module
-![Fluid Transportation Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/fluid_transportation_module.png)
+![Fluid Transportation Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/fluid_trans_module.png)
+
 With this block you can attach fluid pipes or fluiducts to the portal, allowing transfers of the fluid on portal activation if the connecting portal has a Fluid Transportation Module as well.
 
 ***
 
 ### Item Transportation Module
-![Item Transportation Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/item_transportation_module.png)
+![Item Transportation Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/item_trans_module.png)
+
 When attached with an Itemduct or similar device (such as a hopper), an active portal will transport the item to a connected portal frame with an Item Transportation Module configured with it.
 
 ***
 
 ### Energy Transportation Module
-![Energy Transportation Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/energy_transportation_module.png)
+![Energy Transportation Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/energy_trans_module.png)
+
 With this block you can attach energized conduits to the portal, allowing the transfer of energy on portal activation if the connecting portal has an Energy Transportation Module as well.
 
 ***
 
 ### Dimensional Bridge Stabilizer
 ![Dimensional Bridge Stabilizer Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/dbs.png)
+
 DBS blocks can be configured in 2 width, 3 length, and at least 2 high. When configured correctly, it will turn into a multiblock structure when right-clicked on with a wrench.
 
 A DBS is the energized container and central hub for the wormhole technology. It stabilizes a point of space through dimensions so that wormhole formation and information can be sent through safely. The default 2x3x2 configuration can maintain 4 active portals and hold 30,000 RF. Every new tier upward will allow 2 more portal connections and 15,000 RF to be stored.
@@ -96,10 +106,12 @@ It takes an enormous amount of energy to stabilize and transfer bio data through
 
 ### Bordered Quartz
 ![Bordered Quartz Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/bordered_quartz.png)
+
 Purely decorative.
 
 ***
 
 ### Ender-Infused Metal
 ![Ender-Infused Metal Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/ender_infused_metal.png)
+
 Another decorative block.
