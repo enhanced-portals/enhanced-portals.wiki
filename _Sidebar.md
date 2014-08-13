@@ -1,20 +1,20 @@
 > ## [HOME](https://github.com/SkyNetAB/enhanced-portals/wiki/)
 
-> * ### [about](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [about](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
 
 > ## [PORTALS](https://github.com/SkyNetAB/enhanced-portals/wiki/)
 
-> * ### [getting started](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [getting started](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
 
-> * ### [stabilizing dimensions](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [stabilizing dimensions](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
 
-> * ### [building the harness](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [building the harness](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
 
-> * ### [igniting a black hole](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [igniting a black hole](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
 
-> * ### [phoning home](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [phoning home](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
 
-> * ### [accessorizing](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
+> * [accessorizing](https://github.com/SkyNetAB/enhanced-portals/wiki/About)
 
 > ## CRAFTING
 
