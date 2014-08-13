@@ -10,46 +10,46 @@ The base chip used to craft the other modules.
 ### Particle Destroyer Module
 ![Particle Destroyer Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/particle_destroyer_module.png)
 
-The base chip used to craft the other modules.
+Stops particles from being created.
 
 ***
 
 ### Rainbow Particle Module
 ![Rainbow Particle Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/rainbow_module.png)
 
-The base chip used to craft the other modules.
+Randomizes particle colors.
 
 ***
 
 ### Silencer Module
 ![Silencer Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/silencer_module.png)
 
-The base chip used to craft the other modules.
+The Portal will no longer produce noise.
 
 ***
 
 ### Momentum Module
 ![Momentum Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/momentum_module.png)
 
-The base chip used to craft the other modules.
+Entities keep their momentum on entry.
 
 ***
 
 ### Particle Shader Module
 ![Particle Shader Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/particle_shader_module.png)
 
-The base chip used to craft the other modules.
+Particles randomly spawn darker and lighter.
 
 ***
 
 ### Facing Module
 ![Facing Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/facing_module.png)
 
-The base chip used to craft the other modules.
+Allows entites to exit a particular cardinal direction. To change directions, hold in hand and shift-right click.
 
 ***
 
 ### Featherfall Module
 ![Featherfall Module Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/featherfall_module.png)
 
-The base chip used to craft the other modules.
+Fall damage will be negated when teleporting.
