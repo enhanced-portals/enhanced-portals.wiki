@@ -1,7 +1,3 @@
-# BLOCKS
-
-***
-
 ### Portal Frame
 The Portal Frame made out of a reinforced metal that, when exposed to high gravity, strengthen it, making it ideal in the strenuous task of harnessing a wormhole portal. It is used in the construction of a Portal, and in the crafting of other portal blocks.
 
