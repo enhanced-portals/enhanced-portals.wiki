@@ -4,6 +4,6 @@
 
 > ## CRAFTING
 
-* ### [BLOCKS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks)
+> * ### [BLOCKS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks)
 
-* ### [ITEMS](https://github.com/SkyNetAB/enhanced-portals/wiki/Items)
+> * ### [ITEMS](https://github.com/SkyNetAB/enhanced-portals/wiki/Items)
