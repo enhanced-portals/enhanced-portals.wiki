@@ -120,7 +120,7 @@ With this block you can attach energized conduits to the portal, allowing the tr
 
 DBS blocks can be configured in 2 width, 3 length, and at least 2 high. When configured correctly, it will turn into a multiblock structure when right-clicked on with a [Wrench](https://github.com/SkyNetAB/enhanced-portals/wiki/Items#wrench).
 
-![A configured DBS](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/dbs.png)
+![A configured DBS](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/dbs_setup.png)
 
 A DBS is the energized container and central hub for the wormhole technology. It stabilizes a point of space through dimensions so that wormhole formation and information can be sent through safely. The default 2x3x2 configuration can maintain 4 active portals and hold 30,000 RF. Every new tier upward will allow 2 more portal connections and 15,000 RF to be stored.
 
