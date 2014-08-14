@@ -4,7 +4,7 @@ For the [Portal Frames](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks
 
 Once you place your [Controller](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#portal-controller) down, you will need to manually link the portal with a [DBS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dimensional-bridge-stabilizer) by creating a [Location Card](https://github.com/SkyNetAB/enhanced-portals/wiki/Items#location-card), placing it into a [DBS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dimensional-bridge-stabilizer), and once it is set you may right-click with it against a [Portal Controller](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#portal-controller) to initialize the Portal Frame.
 
-![The DBS GUI with a Location Card](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/dbs_location_set.png) ![A configured Portal Frame](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/portal_frame.png)
+![A configured Portal Frame](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/portal_frame.png) ![The DBS GUI with a Location Card](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/dbs_location_set.png)
 
 If you've configured the portal correctly, the portal will link and you may access the [Portal Controller](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#portal-controller) with a [Wrench](https://github.com/SkyNetAB/enhanced-portals/wiki/Items#wrench) to configure its Unique Identifier. The UID is an address that must be unique to that portal.
 
