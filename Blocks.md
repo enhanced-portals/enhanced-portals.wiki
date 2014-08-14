@@ -17,6 +17,8 @@
 
 The Portal Frame made out of a reinforced metal that, when exposed to high gravity, strengthen it, making it ideal in the strenuous task of harnessing a wormhole portal. It is used in the construction of a Portal, and in the crafting of other portal blocks.
 
+![A configured Portal Frame](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/portal_frame.png)
+
 ***
 
 ### Portal Controller
@@ -26,6 +28,8 @@ The Portal Controller is the computational hub for the entire Portal structure. 
 
 To link the Controller to a [DBS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dimensional-bridge-stabilizer), you will need to right click on it with a [Location Card](https://github.com/SkyNetAB/enhanced-portals/wiki/Items#location-card) that has already been synced to a [DBS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dimensional-bridge-stabilizer). Once it has been successfully linked, you may set the portals Unique ID (UID), which allows you to access the portal, if configured with a [Dialing Device](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dialing-device).
 
+![The Unique ID GUI](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/uid.png)
+
 If you set the Controller to Private, only portals on the same [DBS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dimensional-bridge-stabilizer) can access it. However, private portals may dial to outside, public portals.
 
 ***
@@ -34,6 +38,8 @@ If you set the Controller to Private, only portals on the same [DBS](https://git
 ![Redstone Interface Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/redstone_interface.png)
 
 The Redstone Interface portal block allows you to interact with portal subroutines through the use of simple redstone signals. Simply craft and attach the block in any configuration to the frame and right-click on it with a [Wrench](https://github.com/SkyNetAB/enhanced-portals/wiki/Items#wrench) to access the Redstone Interface GUI.
+
+![The Redstone Interface GUI](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/redstone_interface_gui.png)
 
 Keep in mind that you can add as many Redstone Interface blocks as you'd like to increase your options in what you can accomplish.
 
@@ -65,6 +71,8 @@ You can set your Redstone Interface to one of two modes: Input and Output. Input
 ![Network Interface Recipe](http://mods.atomicbase.com/enhancedportals/forum_files/recipes/network_interface.png)
 
 The Network Interface augments the [Portal Controller](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#portal-controller) to establish a network connection to other portals. When crafted and placed onto a portal frame, you can right click on it with a [Wrench](https://github.com/SkyNetAB/enhanced-portals/wiki/Items#wrench) to access the Network GUI.
+
+![The Network ID GUI](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/nid.png)
 
 By setting a network identifier in it's GUI, it will connect to all the portals linked up to the same network identifier. By using a [Redstone Interface](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#redstone-interface) and setting it to create a portal, it will create a portal to the next portal in the network list (defined by the order in which you add them).
 
@@ -112,9 +120,13 @@ With this block you can attach energized conduits to the portal, allowing the tr
 
 DBS blocks can be configured in 2 width, 3 length, and at least 2 high. When configured correctly, it will turn into a multiblock structure when right-clicked on with a [Wrench](https://github.com/SkyNetAB/enhanced-portals/wiki/Items#wrench).
 
+![A configured DBS](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/dbs.png)
+
 A DBS is the energized container and central hub for the wormhole technology. It stabilizes a point of space through dimensions so that wormhole formation and information can be sent through safely. The default 2x3x2 configuration can maintain 4 active portals and hold 30,000 RF. Every new tier upward will allow 2 more portal connections and 15,000 RF to be stored.
 
 It takes an enormous amount of energy to stabilize and transfer bio data through a portal. You can choose to use less energy to reinforce the wormhole at the cost of instability. Unstable wormhole transmissions may cause undesired side effects.
+
+![The DBS GUI](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/dbs_gui.png)
 
 ***
 
