@@ -8,9 +8,13 @@ Once you place your [Controller](https://github.com/SkyNetAB/enhanced-portals/wi
 
 If you've configured the portal correctly, the portal will link and you may access the [Portal Controller](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#portal-controller) with a [Wrench](https://github.com/SkyNetAB/enhanced-portals/wiki/Items#wrench) to configure its Unique Identifier. The UID is an address that must be unique to that portal.
 
+![The Unique ID GUI](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/uid.png)
+
 If you deconstruct the [Portal Controller](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#portal-controller) of a linked portal, the link with the [DBS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dimensional-bridge-stabilizer) will be lost and you will have to re-establish the link with a [DBS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dimensional-bridge-stabilizer) again before it can be activated.
 
 There are two ways for portals to send and receive data with each other. The first is to be connected to a network, and to do that, you must include another type of frame block called the [Network Interface](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#network-interface). This block allows you to access a linking dialer. Simply dial in a specific Network ID (NID) and those portals on the specified network will link their wormholes to each other.
+
+![The Network ID GUI](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/nid.png)
 
 After re-configuring a portal, you will need to reinitialize it by right-clicking on any connected portal block with a [Wrench](https://github.com/SkyNetAB/enhanced-portals/wiki/Items#wrench).
 
