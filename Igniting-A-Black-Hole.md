@@ -7,3 +7,9 @@ By utilizing the [Redstone Interface](https://github.com/SkyNetAB/enhanced-porta
 ![The Redstone Interface GUI](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/redstone_interface_gui.png)
 
 ![Starting a Portal connection](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/portal_start.png)
+
+
+***
+
+
+### Next :: [Phoning Home](https://github.com/SkyNetAB/enhanced-portals/wiki/Phoning-Home)
