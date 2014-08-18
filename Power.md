@@ -2,9 +2,13 @@
 
 Enhanced Portals utilizes RF (Redstone Flux), which can be created primarily through [Thermal Expansion](http://teamcofh.com/thermal-expansion/). If you happen to use a different power type there are several power converters out there.
 
+***
+
 ### The Dimensional Bridge Stabilizer
 
 Currently, the DBS stores 15,000 RF a tier (a freshly initialized DBS with the default dimensions has 2 tiers, so it will store at least 30,000 RF). An active portal connection will drain XX / second with no instability and XX / transfer.
+
+***
 
 ### Turning off the power requirements
 
