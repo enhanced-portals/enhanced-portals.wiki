@@ -26,6 +26,8 @@ The Portal Frame made out of a reinforced metal that, when exposed to high gravi
 
 The Portal Controller is the computational hub for the entire Portal structure. It acts as a hub and communicates with the [DBS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dimensional-bridge-stabilizer) to stabilize and transfer data to and from the wormhole. You can remove, replace, or add more portal blocks onto the portal structure, but as long as the Portal Controller doesn't get broken, you wont need to re-establish a link to the [DBS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dimensional-bridge-stabilizer).
 
+It is also important that the portal Controller is placed against the air blocks that you intend to create a portal in, however the Controller doesn't actually need to be connected to the portal frame.
+
 To link the Controller to a [DBS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dimensional-bridge-stabilizer), you will need to right click on it with a [Location Card](https://github.com/SkyNetAB/enhanced-portals/wiki/Items#location-card) that has already been synced to a [DBS](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dimensional-bridge-stabilizer). Once it has been successfully linked, you may set the portals Unique ID (UID), which allows you to access the portal, if configured with a [Dialing Device](https://github.com/SkyNetAB/enhanced-portals/wiki/Blocks#dialing-device).
 
 ![The Unique ID GUI](http://mods.atomicbase.com/enhancedportals/forum_files/wiki/uid.png)
