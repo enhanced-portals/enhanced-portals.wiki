@@ -25,3 +25,9 @@
 > * [modules](https://github.com/SkyNetAB/enhanced-portals/wiki/Modules)
 
 > * [upgrades](https://github.com/SkyNetAB/enhanced-portals/wiki/Upgrades)
+
+> ## ADDONS
+
+> * [computercraft](https://github.com/SkyNetAB/enhanced-portals/wiki/ComputerCraft)
+
+> * [opencomputers](https://github.com/SkyNetAB/enhanced-portals/wiki/OpenComputers)
